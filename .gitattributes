@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
+*.dds binary
+gamedata/textures/ui/ui_global_map.dds filter=lfs diff=lfs merge=lfs -text
